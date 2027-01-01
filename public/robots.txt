@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /me
+Disallow: /settings
+Disallow: /activities/*/complete
+Disallow: /login
+Disallow: /signup
+Disallow: /auth/
+
+Sitemap: https://dontbe.online/sitemap.xml

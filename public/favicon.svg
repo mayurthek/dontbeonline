@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 56" role="img" aria-label="dontbe.online">
+  <g fill="#20251F">
+    <rect x="2" y="16" width="22" height="22" rx="5" transform="rotate(-8 13 27)" />
+    <rect x="23" y="4" width="24" height="24" rx="5" transform="rotate(6 35 16)" />
+    <rect x="36" y="28" width="24" height="24" rx="5" transform="rotate(-5 48 40)" />
+  </g>
+  <g fill="#F5F2E9">
+    <circle cx="12" cy="27" r="2.4" />
+    <circle cx="30" cy="12" r="2.4" />
+    <circle cx="40" cy="20" r="2.4" />
+    <circle cx="43" cy="38" r="2.4" />
+    <circle cx="52" cy="38" r="2.4" />
+    <circle cx="43" cy="46" r="2.4" />
+  </g>
+</svg>
